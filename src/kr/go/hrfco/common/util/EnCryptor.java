@@ -18,7 +18,7 @@ public class EnCryptor {
     }
     
     public static void main(String[] args) {
-        String encryptedDriverClassName = encryptor.encrypt("oracle.jdbc.OracleDriver");
+    	String encryptedDriverClassName = encryptor.encrypt("oracle.jdbc.OracleDriver");
         String encryptedURL = encryptor.encrypt("jdbc:oracle:thin:@//192.168.0.81:1521/orcl.oracle.com");
         String encryptedID = encryptor.encrypt("plt");
         String encryptedPWD = encryptor.encrypt("plt1");
@@ -26,6 +26,3 @@ public class EnCryptor {
         // System.out.println("DB : " + encryptedDriverClassName+ " | Encrypted URL : " + encryptedURL + " | Encrypted ID : " + encryptedID + " | Encrypted PWD : " + encryptedPWD );
 	}
 }
-
-
-

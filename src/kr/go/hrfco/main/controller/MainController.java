@@ -65,7 +65,28 @@ public class MainController {
     		return "../../error/error";
     	}
     }
-
+    
+    /**
+	 *  시설주제도,침수주제도 shp 반환
+	 *
+	 * @author 김민수
+	 * @since 2026.03.11
+	 * @return String "/main/theme_layer_view"
+	*/
+	
+    @RequestMapping("/selectThemeLayerInfo")
+    public String testView1(Model model) {
+    	try {
+    		return "/main/theme_layer_view";
+    	} catch (IllegalArgumentException ie) {
+    		log.error(ie.toString());
+    		return "../../error/error";
+    	} catch (NullPointerException ne) {
+    		log.error(ne.toString());
+    		return "../../error/error";
+    	}
+    }
+    
 	/**
 	 * 실시간 환경부 수위 관측소 10분 데이터 리턴 Controller
 	 *

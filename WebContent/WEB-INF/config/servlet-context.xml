@@ -45,6 +45,7 @@
 	<mvc:resources mapping="/upload/**" location="/upload/" />
 	<mvc:resources mapping="/img/**" location="/img/" />
 	<mvc:resources mapping="/fonts/**" location="/fonts/" />
+	<mvc:resources mapping="/data/**" location="/data/" />
 
     <mvc:annotation-driven />
     <context:component-scan base-package="kr.go.hrfco" />
